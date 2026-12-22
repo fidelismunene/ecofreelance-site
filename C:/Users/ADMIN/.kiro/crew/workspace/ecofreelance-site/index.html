@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco freelance Technology Plus - Solutions through research</title>
+    <meta name="description" content="Cutting-edge technology solutions spanning AI, blockchain, cybersecurity, and emerging technologies. Transform complex challenges into innovative digital solutions.">
+    <meta name="keywords" content="AI, Machine Learning, Blockchain, Cybersecurity, Web Development, Software Development, Kenya, Technology Solutions">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <img src="assets/logo.jpeg" alt="Eco freelance Technology Plus" class="logo">
+                <span class="brand-text">EcoTech+</span>
+            </div>
+            
+            <!-- Desktop Navigation -->
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#portfolio" class="nav-link">Portfolio</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <button class="btn btn-primary" onclick="openWhatsApp()">Get Started</button>
+            </div>
+
+            <!-- Mobile menu button -->
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="gradient-text">Eco freelance Technology Plus</span>
+                </h1>
+                <p class="hero-subtitle">Solutions through research</p>
+                <p class="hero-description">
+                    Cutting-edge technology solutions spanning AI, blockchain, cybersecurity, 
+                    and emerging technologies. We transform complex challenges into innovative digital solutions.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary btn-large" onclick="openWhatsApp()">Get Started</button>
+                    <button class="btn btn-outline btn-large" onclick="openPortfolio()">View Portfolio</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-description">
+                    Comprehensive technology solutions across multiple domains, 
+                    delivering innovation and expertise to drive your business forward.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <!-- AI & Data Science -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="service-title">AI & Data Science</h3>
+                    <p class="service-description">Intelligent systems using Python's rich ML ecosystem</p>
+                    
+                    <div class="service-details">
+                        <h4>Services:</h4>
+                        <ul class="service-list">
+                            <li>AI Prompt Writing</li>
+                            <li>Machine Learning</li>
+                            <li>Data Analysis</li>
+                        </ul>
+                        
+                        <h4>Technologies:</h4>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">TensorFlow</span>
+                            <span class="tech-tag">scikit-learn</span>
+                            <span class="tech-tag">PyTorch</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Web & Software Development -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="service-title">Web & Software Development</h3>
+                    <p class="service-description">Modern web applications and software solutions</p>
+                    
+                    <div class="service-details">
+                        <h4>Services:</h4>
+                        <ul class="service-list">
+                            <li>React Native</li>
+                            <li>Django Apps</li>
+                            <li>Mobile Development</li>
+                        </ul>
+                        
+                        <h4>Technologies:</h4>
+                        <div class="tech-tags">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Django</span>
+                            <span class="tech-tag">PHP</span>
+                            <span class="tech-tag">Java</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Emerging Technologies -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3 class="service-title">Emerging Technologies</h3>
+                    <p class="service-description">Cutting-edge solutions for tomorrow's challenges</p>
+                    
+                    <div class="service-details">
+                        <h4>Services:</h4>
+                        <ul class="service-list">
+                            <li>Self-Driving Cars</li>
+                            <li>Quantum Computing</li>
+                            <li>Zero-Knowledge Proofs</li>
+                        </ul>
+                        
+                        <h4>Technologies:</h4>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Quantum Computing</span>
+                            <span class="tech-tag">IoT</span>
+                            <span class="tech-tag">Edge Computing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Blockchain & Crypto -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-link"></i>
+                    </div>
+                    <h3 class="service-title">Blockchain & Crypto</h3>
+                    <p class="service-description">Secure blockchain solutions and cryptocurrency systems</p>
+                    
+                    <div class="service-details">
+                        <h4>Services:</h4>
+                        <ul class="service-list">
+                            <li>Smart Contracts</li>
+                            <li>Cryptography</li>
+                            <li>Mining</li>
+                            <li>TON Development</li>
+                        </ul>
+                        
+                        <h4>Technologies:</h4>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Solidity</span>
+                            <span class="tech-tag">Web3</span>
+                            <span class="tech-tag">Ethereum</span>
+                            <span class="tech-tag">TON</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cybersecurity & Forensics -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="service-title">Cybersecurity & Forensics</h3>
+                    <p class="service-description">Comprehensive security solutions and digital forensics</p>
+                    
+                    <div class="service-details">
+                        <h4>Services:</h4>
+                        <ul class="service-list">
+                            <li>Digital Forensics</li>
+                            <li>Security Auditing</li>
+                            <li>Penetration Testing</li>
+                        </ul>
+                        
+                        <h4>Technologies:</h4>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Penetration Testing</span>
+                            <span class="tech-tag">Forensics Tools</span>
+                            <span class="tech-tag">Security Auditing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Marketing & Databases -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="service-title">Marketing & Databases</h3>
+                    <p class="service-description">Data-driven marketing and robust database solutions</p>
+                    
+                    <div class="service-details">
+                        <h4>Services:</h4>
+                        <ul class="service-list">
+                            <li>Digital Marketing</li>
+                            <li>Database Design</li>
+                            <li>Data Analytics</li>
+                        </ul>
+                        
+                        <h4>Technologies:</h4>
+                        <div class="tech-tags">
+                            <span class="tech-tag">SQL</span>
+                            <span class="tech-tag">NoSQL</span>
+                            <span class="tech-tag">Analytics</span>
+                            <span class="tech-tag">SEO</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-description">
+                    Showcasing our expertise through real-world applications and innovative solutions.
+                </p>
+            </div>
+
+            <div class="portfolio-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Leo Copilot</h3>
+                        <a href="https://github.com/fidelismunene/leo-copilot" target="_blank" class="project-link">
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    <p class="project-description">AI-powered assistant for enhanced productivity</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">AI</span>
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Machine Learning</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Map Ur Waste</h3>
+                        <a href="https://github.com/fidelismunene/map-ur-waste-1" target="_blank" class="project-link">
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    <p class="project-description">Waste management mapping solution</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Mapping</span>
+                        <span class="tech-tag">Environmental</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Memepesa</h3>
+                        <a href="https://github.com/fidelismunene/Memepesa-1" target="_blank" class="project-link">
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    <p class="project-description">Innovative financial technology solution</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">FinTech</span>
+                        <span class="tech-tag">Blockchain</span>
+                        <span class="tech-tag">Mobile</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Self-Driving Cars</h3>
+                        <a href="https://github.com/fidelismunene/Self-Driving-Cars" target="_blank" class="project-link">
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    <p class="project-description">Autonomous vehicle control systems</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">AI</span>
+                        <span class="tech-tag">Computer Vision</span>
+                        <span class="tech-tag">Autonomous Systems</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-description">
+                    Ready to transform your ideas into reality? Let's discuss your project and explore how we can help.
+                </p>
+            </div>
+
+            <div class="contact-content">
+                <!-- Contact Information -->
+                <div class="contact-info">
+                    <h3 class="contact-info-title">Contact Information</h3>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>ecofreelancetechnologyplus@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Phone</h4>
+                            <p>0758297618</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Location</h4>
+                            <p>Watamu, Kilifi, Kenya</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>GitHub</h4>
+                            <p>Fidelis Munene Gitonga</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <div class="contact-form-card">
+                        <h3 class="form-title">Send us a message</h3>
+                        <p class="form-description">We'll get back to you as soon as possible.</p>
+                        
+                        <form class="contact-form" id="contact-form" action="mailto:ecofreelancetechnologyplus@gmail.com" method="post" enctype="text/plain">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" name="message" placeholder="Your Message" rows="4" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="assets/logo.jpeg" alt="Eco freelance Technology Plus" class="footer-logo">
+                    <span class="footer-brand-text">EcoTech+</span>
+                </div>
+                <div class="footer-links">
+                    <a href="#home" class="footer-link">Home</a>
+                    <a href="#services" class="footer-link">Services</a>
+                    <a href="#portfolio" class="footer-link">Portfolio</a>
+                    <a href="#contact" class="footer-link">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Eco freelance Technology Plus. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Portfolio Modal -->
+    <div id="portfolio-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Portfolio - GitHub Projects</h3>
+                <span class="close" onclick="closePortfolio()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <iframe id="github-iframe" src="" frameborder="0"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button id="scroll-to-top" class="scroll-to-top" onclick="scrollToTop()">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- WhatsApp Chat Button -->
+    <div id="whatsapp-chat" class="whatsapp-chat" onclick="openWhatsApp()">
+        <i class="fab fa-whatsapp"></i>
+        <span class="chat-text">Chat with us</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
